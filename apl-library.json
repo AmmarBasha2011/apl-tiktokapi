@@ -1,20 +1,20 @@
 {
-  "name": "tiktokapi",
-  "package": "TikTokApi",
-  "version": "1.0.0",
-  "title": "مكتبة tiktokapi — مكتبة TikTokApi للغة APL للغة APL",
-  "description": "مكتبة TikTokApi للغة APL. كلمات عربية للغة APL تلف حزمة TikTokApi.",
-  "entry": "tiktokapi_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "TikTokApi"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tiktokapi"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tiktokapi"
+ "name": "tiktokapi",
+ "package": "TikTokApi",
+ "version": "1.0.0",
+ "title": "مكتبة tiktokapi للغة APL",
+ "description": "مكتبة TikTokApi للغة APL. كلمات عربية للغة APL تلف حزمة TikTokApi.",
+ "entry": "tiktokapi_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "TikTokApi"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tiktokapi"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tiktokapi"
 }
